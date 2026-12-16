@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "it.salvatore.turni", "sha256_cert_fingerprints": ["6F:DF:E4:FB:CD:37:4C:F3:26:2C:F5:33:B4:1D:BF:96:03:09:C3:6C:60:A4:7D:57:59:BD:3C:CA:52:F6:ED:F4"] }
+}]
